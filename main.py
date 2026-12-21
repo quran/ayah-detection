@@ -37,6 +37,8 @@ end_of_ayah = False
 
 
 def process_ayat(ayat):
+    if not ayat:
+        return []
     result = []
     cur_y = ayat[0][1]
     same_line = []
